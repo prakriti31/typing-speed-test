@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(screencapture -x /tmp/typing-test-screenshot.png)",
+      "Bash(curl -s http://localhost:5173/src/App.jsx)"
+    ]
+  }
+}
